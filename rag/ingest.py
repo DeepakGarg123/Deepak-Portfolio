@@ -6,7 +6,7 @@ from langchain_text_splitters import (
     MarkdownHeaderTextSplitter,
     RecursiveCharacterTextSplitter,
 )
-from langchain_huggingface import HuggingFaceEmbeddings
+from langchain_community.embeddings.fastembed import FastEmbedEmbeddings
 from langchain_community.vectorstores import FAISS
 
 
@@ -18,7 +18,7 @@ FAISS_DIRECTORY = BASE_DIR / "faiss_index"
 
 
 # 2. Configure embedding model
-MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
+MODEL_NAME = "BAAI/bge-small-en-v1.5"
 
 
 def load_knowledge_base():
@@ -73,12 +73,11 @@ def create_chunks(markdown_text):
 
 
 def create_embeddings():
-    """Initialize the Hugging Face embedding model."""
+    """Initialize the FastEmbed embedding model."""
 
-    embeddings = HuggingFaceEmbeddings(
+    embeddings = FastEmbedEmbeddings(
         model_name=MODEL_NAME,
-        model_kwargs={"device": "cpu"},
-        encode_kwargs={"normalize_embeddings": True},
+        max_length=512
     )
 
     print("Embedding model initialized.")
