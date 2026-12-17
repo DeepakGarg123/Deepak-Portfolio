@@ -1,7 +1,6 @@
 
 from pathlib import Path
 
-from langchain_core.documents import Document
 from langchain_text_splitters import (
     MarkdownHeaderTextSplitter,
     RecursiveCharacterTextSplitter,
@@ -37,13 +36,12 @@ def load_knowledge_base():
 
 
 def create_chunks(markdown_text):
-    """Split Markdown into meaningful, section-aware chunks."""
+    """Split Markdown into meaningful section-aware chunks."""
 
+    # Split only at main and subsection headings
     headers_to_split_on = [
         ("#", "main_section"),
         ("##", "subsection"),
-        ("###", "topic"),
-        ("####", "subtopic"),
     ]
 
     markdown_splitter = MarkdownHeaderTextSplitter(
@@ -53,15 +51,16 @@ def create_chunks(markdown_text):
 
     sections = markdown_splitter.split_text(markdown_text)
 
+    # Split large sections into smaller chunks
     text_splitter = RecursiveCharacterTextSplitter(
-        chunk_size=700,
-        chunk_overlap=100,
+        chunk_size=1200,
+        chunk_overlap=200,
         separators=["\n\n", "\n", ". ", " ", ""],
     )
 
     chunks = text_splitter.split_documents(sections)
 
-    # Add source and unique chunk ID to metadata
+    # Add metadata
     for index, chunk in enumerate(chunks):
         chunk.metadata["source"] = KNOWLEDGE_BASE.name
         chunk.metadata["chunk_id"] = index
@@ -73,11 +72,11 @@ def create_chunks(markdown_text):
 
 
 def create_embeddings():
-    """Initialize the FastEmbed embedding model."""
+    """Initialize FastEmbed."""
 
     embeddings = FastEmbedEmbeddings(
         model_name=MODEL_NAME,
-        max_length=512
+        max_length=512,
     )
 
     print("Embedding model initialized.")
@@ -86,7 +85,7 @@ def create_embeddings():
 
 
 def build_vector_database(chunks, embeddings):
-    """Convert chunks into vectors and save them in FAISS."""
+    """Create and save the FAISS vector database."""
 
     vector_store = FAISS.from_documents(
         documents=chunks,
