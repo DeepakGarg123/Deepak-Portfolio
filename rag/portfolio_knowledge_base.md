@@ -183,7 +183,7 @@ Deepak uses Visual Studio Code as his development environment.
 
 **Project type:** Retrieval-Augmented Generation (RAG) document question-answering application
 
-**Status:** Runs locally on Deepak's computer; not publicly deployed.
+**Status:** Deployed on Streamlit Community Cloud.
 
 #### Purpose
 
@@ -208,7 +208,7 @@ grounded in that material.
 - Streamlit
 - LangChain
 - FAISS
-- Hugging Face `all-MiniLM-L6-v2`
+- BAAI/bge-small-en-v1.5 (FastEmbed)
 - BM25
 - Reciprocal Rank Fusion (RRF)
 - Google Gemini API
@@ -220,7 +220,7 @@ grounded in that material.
 1. The user uploads one or more supported documents.
 2. The application extracts text from the uploaded documents.
 3. The extracted text is divided into smaller chunks for retrieval.
-4. The Hugging Face embedding model converts text chunks into vector
+4. The Fast embedding model converts text chunks into vector
     representations.
 5. FAISS performs semantic similarity retrieval.
 6. BM25 performs keyword-based retrieval.
@@ -248,7 +248,7 @@ PDFs, Word files, PowerPoint files, spreadsheets, CSVs, and text files,
 then ask questions about them. It combines semantic retrieval through
 FAISS with keyword retrieval through BM25. RRF merges the retrieval
 rankings, and an LLM uses the retrieved context to generate an answer.
-Deepak has implemented and run this application locally; it is not
+Deepak has implemented and run this application locally; it is 
 currently publicly deployed."
 
 ------------------------------------------------------------------------

@@ -6,6 +6,7 @@ from langchain_community.embeddings.fastembed import FastEmbedEmbeddings
 from langchain_community.vectorstores import FAISS
 from rank_bm25 import BM25Okapi
 
+from rag.llm import generate_rag_response
 
 # 1. Define paths
 BASE_DIR = Path(__file__).resolve().parent
@@ -191,6 +192,24 @@ def display_results(results):
         print("\n" + "-" * 60)
 
 
+def build_context(results):
+    """Combine retrieved document chunks into one context string."""
+
+    context_parts = []
+
+    for rank, (document, score) in enumerate(results, start=1):
+        subsection = document.metadata.get(
+            "subsection", "Unknown section"
+        )
+
+        context_parts.append(
+            f"[Source {rank}: {subsection}]\n"
+            f"{document.page_content}"
+        )
+
+    return "\n\n".join(context_parts)
+
+
 def main():
 
     print("\nPortfolio RAG Retrieval System\n", flush=True)
@@ -237,6 +256,18 @@ def main():
         )
 
         display_results(results)
+
+        if not results:
+            continue
+
+        context = build_context(results)
+
+        print("\n========== GENERATING ANSWER ==========\n")
+
+        answer = generate_rag_response(question, context)
+
+        print("========== FINAL ANSWER ==========\n")
+        print(answer)
 
 
 if __name__ == "__main__":
