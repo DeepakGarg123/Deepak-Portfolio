@@ -2,6 +2,7 @@
 <html lang="en">
 
 <head>
+  <link rel="stylesheet" href="css/chatbot.css">
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>DG. — Deepak Garg · Generative AI Developer</title>
@@ -2152,6 +2153,49 @@
       document.getElementById('mainNav').style.boxShadow = window.scrollY > 20 ? '0 4px 30px rgba(0,0,0,.5)' : '';
     });
   </script>
+
+<!-- Floating AI Chatbot -->
+<div id="chatbot-container">
+
+    <button id="chatbot-toggle" aria-label="Open AI chatbot">
+        ✦
+    </button>
+
+    <div id="chatbot-window" class="chatbot-hidden">
+
+        <div class="chatbot-header">
+            <div>
+                <h3>Deepak's AI Assistant</h3>
+                <span>Ask me anything about Deepak</span>
+            </div>
+
+            <button id="chatbot-close" aria-label="Close chatbot">
+                ×
+            </button>
+        </div>
+
+        <div id="chatbot-messages">
+            <div class="bot-message">
+                Hi! 👋 I'm Deepak's portfolio assistant.
+                Ask me about his projects, skills or education.
+            </div>
+        </div>
+
+        <div class="chatbot-input-area">
+            <input
+                type="text"
+                id="chatbot-input"
+                placeholder="Ask a question..."
+                maxlength="1000"
+            />
+
+            <button id="chatbot-send">Send</button>
+        </div>
+
+    </div>
+
+</div>
+<script src="js/chatbot.js" defer></script>
 </body>
 
 </html>
