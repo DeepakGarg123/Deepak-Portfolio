@@ -5,7 +5,7 @@ pydantic
 python-dotenv
 google-genai
 groq
-fastembed
+fastembed>=0.2.0
 langchain-community
 langchain-text-splitters
 faiss-cpu
