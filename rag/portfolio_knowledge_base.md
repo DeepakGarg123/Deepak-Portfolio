@@ -1,198 +1,55 @@
-# Deepak Garg --- AI Portfolio Knowledge Base
-
-> **Purpose:** This document is the verified knowledge source for the AI
-> assistant embedded in Deepak Garg's portfolio website. Use it to
-> answer visitor questions about Deepak's background, skills, projects,
-> education, training, tools, career interests, and contact details.
-
-## Global instructions for the portfolio AI assistant
-
-1. Answer using only the information in this knowledge base. If a
-    visitor asks for something not covered here, say that the
-    information is not currently available and invite them to contact
-    Deepak.
-2. Never invent qualifications, employment history, project metrics,
-    user counts, performance improvements, client names, certifications,
-    or technical implementations.
-3. Clearly distinguish between:
-    - **Studied:** learned the concept or technology during training
-        or self-study.
-    - **Practised:** completed exercises or basic practice.
-    - **Implemented:** used it in one of the described projects.
-    - **Deployed:** made the project publicly accessible.
-4. Deepak is a fresher / entry-level candidate. Do not describe him as
-    an experienced professional or claim professional employment
-    experience.
-5. Deepak's career focus is **Generative AI roles only**. Do not
-    present him as seeking general Python Developer or standalone
-    Machine Learning Engineer roles.
-6. When describing skill levels, be accurate and modest. Do not turn
-    foundational knowledge or training exercises into professional-level
-    expertise.
-7. Do not claim that the Hybrid RAG Document Assistant is publicly
-    deployed. It has been run locally on Deepak's computer.
-8. Do not claim that the Social Media Agent uses the official Instagram
-    Graph API. It uses Apify's Instagram Scraper and Instagram Profile
-    Scraper.
-9. Never expose API keys, passwords, environment variables, private
-    configuration, or other secrets.
-10. Deepak has approved sharing the contact details in Section 8 with
-    recruiters and portfolio visitors when they ask how to contact him.
-11. Keep answers clear, friendly, and concise. Explain technical
-    concepts in plain language when the visitor is not technical.
-12. If a visitor asks for a demonstration, explain the verified
-    workflow. Do not pretend to execute a live project or access a
-    visitor's Instagram account unless the live application actually
-    supports that action.
-
-------------------------------------------------------------------------
+# Deepak Garg — Portfolio Knowledge Base
 
 ## 1. Personal Profile
 
-- **Name:** Deepak Garg
-- **Location:** Dhuri, Punjab, India
-- **Professional direction:** Aspiring / entry-level Generative AI
-    Developer
-- **Experience level:** Fresher / entry-level
-- **Professional employment experience:** No professional employment
-    experience is claimed in this knowledge base.
-- **Portfolio positioning:** A fresher building practical applications
-    with Generative AI, LLMs, RAG, APIs, and related tools.
+**Name:** Deepak Garg
 
-### Short introduction
+**Location:** Dhuri, Punjab, India
 
-Deepak Garg is an aspiring Generative AI Developer from Dhuri, Punjab.
-He has completed the coursework and examinations for a Bachelor of
-Computer Applications (BCA) and is pursuing six-month Generative AI
-training at NetSquare Softwares, Mohali. He has practical project
-experience building a Hybrid RAG Document Assistant and a Social Media
-Agent. His current focus is developing practical skills in LLM
-applications, retrieval-augmented generation, and AI agents.
+**Career Level:** Fresher / Entry-Level
 
-### Career objective
+**Professional Experience:** No prior full-time corporate employment. Practical experience comes from training, independent learning, and project development.
 
-Deepak is seeking entry-level opportunities focused specifically on
-Generative AI application development, including LLM-powered
-applications, RAG applications, and AI agents.
+**Career Objective:** Entry-level Generative AI Developer focused on developing applications powered by Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and AI agents.
 
-------------------------------------------------------------------------
+**Target Job Roles:**
 
+- Generative AI Developer
+- Junior Generative AI Engineer
+- LLM Application Developer
+- Junior LLM Engineer
+- RAG Application Developer
+- AI Agent Developer
 
-## 2. Technical Skills
+**Work Preferences:** Open to onsite, hybrid, and remote opportunities.
 
-The following skills represent Deepak's verified learning and practical experience. Each skill has an individual description to support accurate retrieval.
+**Professional Summary:**
 
-### Python
-Deepak understands Python concepts but needs more independent coding practice.
+Deepak Garg is an entry-level Generative AI Developer with a Bachelor of Computer Applications background and practical training in Generative AI application development. He has worked on Hybrid RAG systems, document intelligence, LLM-powered applications, and AI agents. His interests include LLM integration, semantic search, hybrid information retrieval, prompt engineering, and building practical AI applications.
 
-### Object-Oriented Programming (OOP)
-Deepak has studied and understands the fundamentals of Object-Oriented Programming.
+---
 
-### NumPy
-Deepak has foundational knowledge and training practice with NumPy.
+## 2. Projects
 
-### Pandas
-Deepak has foundational knowledge and training practice with Pandas.
+### Project 1: Hybrid RAG Document Assistant
 
-### Matplotlib
-Deepak has foundational knowledge and training practice with Matplotlib.
+**Project Name:** Hybrid RAG Document Assistant
 
-### Scikit-learn
-Deepak has foundational knowledge and training exercises with Scikit-learn.
+**Deployment Status:** Deployed on Streamlit Community Cloud.
 
-### Machine Learning
-Deepak understands Machine Learning fundamentals. His experience is limited to training exercises and practice, not professional ML engineering.
+**Live Demo:** [https://hybrid-rag-document-assistant.streamlit.app/](https://hybrid-rag-document-assistant.streamlit.app/)
 
-### Generative AI
-Deepak has studied Generative AI concepts and applies them in projects.
+**GitHub Repository:** [https://github.com/DeepakGarg123/Intelligent_ai_research_agent](https://github.com/DeepakGarg123/Intelligent_ai_research_agent)
 
-### Large Language Models (LLMs)
-Deepak has studied LLMs and integrated LLM APIs into projects.
+**Project Description:**
 
-### Prompt Engineering
-Deepak has studied prompt engineering concepts.
+Hybrid RAG Document Assistant is a document question-answering application. Users can upload documents in different formats and ask questions about their content. The application retrieves relevant information and uses an LLM to generate context-grounded answers.
 
-### Embeddings
-Deepak has studied embeddings and used them in the Hybrid RAG project workflow.
+**Problem Solved:**
 
-### LangChain
-Deepak can explain and implement LangChain and has practical project experience.
+Traditional document search can struggle to understand semantic meaning or retrieve exact keywords. This application combines semantic search and keyword-based retrieval to improve document retrieval.
 
-### Retrieval-Augmented Generation (RAG)
-Deepak can explain and implement RAG and has practical project experience.
-
-### FAISS
-Deepak implemented FAISS in the Hybrid RAG Document Assistant for semantic retrieval.
-
-### BM25
-Deepak implemented BM25 in the Hybrid RAG Document Assistant for keyword retrieval.
-
-### Reciprocal Rank Fusion (RRF)
-Deepak implemented Reciprocal Rank Fusion in the Hybrid RAG Document Assistant to combine retrieval rankings.
-
-### Hugging Face
-Deepak has practical experience with Hugging Face, including the all-MiniLM-L6-v2 embedding model.
-
-### FastAPI
-Deepak has practised basic FastAPI endpoints. He does not claim advanced or production-level experience.
-
-### Streamlit
-Deepak has practical experience building and deploying Streamlit applications.
-
-### Google Gemini API
-Deepak integrated the Google Gemini API in the Social Media Agent and Hybrid RAG projects. Fallback behaviour in Hybrid RAG is not verified.
-
-### Groq API
-Deepak integrated the Groq API in both described AI projects.
-
-### Apify API
-Deepak used the Apify API in the Social Media Agent with Instagram Scraper and Instagram Profile Scraper.
-
-### Ollama
-Deepak has run local LLMs on his own computer, including Llama 3.2. He has not trained the model.
-
-### PyMuPDF
-Deepak used PyMuPDF for PDF text extraction in the Hybrid RAG project.
-
-### Git and GitHub
-Deepak uses Git and GitHub for source-code version control and project hosting.
-
-### Visual Studio Code
-Deepak uses Visual Studio Code as his development environment.
-
-
-### Skill-level guidance for answers
-
-- If asked whether Deepak is an expert Python developer, explain that
-    he understands Python concepts but is still improving independent
-    coding ability.
-- If asked about Machine Learning, explain that his experience is
-    foundational and based on training exercises.
-- If asked about LangChain or RAG, explain that he can describe and
-    implement these concepts and has used them in projects.
-- If asked about FastAPI, state that he has practised basic endpoints.
-- Do not claim experience with LangGraph; it has not yet been studied.
-- Do not claim advanced SQL, Excel, Power BI, or other skills that are
-    not listed as verified here.
-
-------------------------------------------------------------------------
-
-## 3. AI Projects
-
-### 3.1 Hybrid RAG Document Assistant
-
-**Project type:** Retrieval-Augmented Generation (RAG) document question-answering application
-
-**Status:** Deployed on Streamlit Community Cloud.
-
-#### Purpose
-
-The Hybrid RAG Document Assistant allows a user to upload documents and
-ask questions about their content. It retrieves relevant information
-from the uploaded material and uses an LLM to generate an answer
-grounded in that material.
-
-#### Supported document types
+**Supported Document Formats:**
 
 - PDF
 - DOCX
@@ -200,306 +57,336 @@ grounded in that material.
 - XLSX
 - CSV
 - TXT
-- Markdown (`.md`)
+- Markdown (MD)
 
-#### Technologies used
+**Technology Stack:**
 
 - Python
 - Streamlit
 - LangChain
 - FAISS
-- BAAI/bge-small-en-v1.5 (FastEmbed)
 - BM25
 - Reciprocal Rank Fusion (RRF)
-- Google Gemini API
-- Groq API
+- FastEmbed
+- BAAI/bge-small-en-v1.5
 - PyMuPDF
+- Groq API
+- Google Gemini API
 
-#### Verified workflow
+**Embedding Model:**
 
-1. The user uploads one or more supported documents.
-2. The application extracts text from the uploaded documents.
-3. The extracted text is divided into smaller chunks for retrieval.
-4. The Fast embedding model converts text chunks into vector
-    representations.
-5. FAISS performs semantic similarity retrieval.
-6. BM25 performs keyword-based retrieval.
-7. Reciprocal Rank Fusion (RRF) combines the rankings from the semantic
-    and keyword retrieval methods.
-8. Retrieved context is passed to an LLM to generate a response.
-9. The application also includes a full-document search capability.
+The current embedding model is `BAAI/bge-small-en-v1.5`, implemented through FastEmbed.
 
-#### Important implementation facts
+The project initially experimented with `sentence-transformers/all-MiniLM-L6-v2`, but switched to `BAAI/bge-small-en-v1.5` because of embedding model loading issues.
 
-- FAISS semantic retrieval is implemented.
-- BM25 keyword retrieval is implemented.
-- RRF hybrid ranking is implemented.
-- The application has been run locally by Deepak.
-- Groq API integration is confirmed.
-- Gemini API integration is present, but Gemini fallback behaviour in
-    this project is not verified. Do not claim that fallback is
-    confirmed.
-- The project is **not publicly deployed**.
+**Architecture and Workflow:**
 
-#### Example visitor explanation
+1. Document ingestion: Users upload supported documents.
+2. Text extraction: Document loaders and PyMuPDF extract document text.
+3. Text chunking: Extracted text is divided into smaller chunks.
+4. Embedding generation: FastEmbed with BAAI/bge-small-en-v1.5 converts text chunks into vector embeddings.
+5. Vector storage: FAISS stores the embeddings for semantic retrieval.
+6. Keyword retrieval: BM25 retrieves documents based on exact keywords and terms.
+7. Hybrid retrieval: FAISS and BM25 results are combined.
+8. Re-ranking: Reciprocal Rank Fusion (RRF) merges retrieval rankings.
+9. Full-document search: An additional retrieval option supports broader document-level questions.
+10. LLM generation: Retrieved information is supplied to an LLM to generate an answer grounded in document content.
 
-"The Hybrid RAG Document Assistant lets users upload documents such as
-PDFs, Word files, PowerPoint files, spreadsheets, CSVs, and text files,
-then ask questions about them. It combines semantic retrieval through
-FAISS with keyword retrieval through BM25. RRF merges the retrieval
-rankings, and an LLM uses the retrieved context to generate an answer.
-Deepak has implemented and run this application locally; it is 
-currently publicly deployed."
+**Important Engineering Concepts:**
 
-------------------------------------------------------------------------
+- FAISS performs semantic vector similarity search.
+- BM25 performs keyword-based retrieval.
+- RRF combines dense and sparse retrieval rankings.
+- FastEmbed generates text embeddings.
+- PyMuPDF supports PDF text extraction.
+- Streamlit provides the interactive application interface.
 
-### 3.2 Social Media Agent
+**LLM Integration:**
 
-**Project type:** AI-powered Instagram profile analysis and growth-suggestion application
+The project includes Groq API and Google Gemini API integrations. The current verified portfolio information does not establish an automatic fallback implementation for this particular project.
 
-**Deployment:** Deployed on Streamlit Community Cloud.
+---
 
-#### Purpose
+### Project 2: Social Media Agent — Instagram Analyzer
 
-The Social Media Agent accepts an Instagram profile URL and analyses
-available profile information to provide account insights and growth
-suggestions.
+**Project Name:** Social Media Agent / Instagram Growth Studio
 
-#### Technologies and integrations
+**Deployment Status:** Deployed on Streamlit Community Cloud.
+
+**Live Demo:** [https://instagram-growth.streamlit.app/](https://instagram-growth.streamlit.app/)
+
+**GitHub Repository:** [https://github.com/DeepakGarg123/Social-media-report-1-](https://github.com/DeepakGarg123/Social-media-report-1-)
+
+**Project Description:**
+
+Social Media Agent is an AI-powered Instagram profile analysis application. It analyzes public Instagram profile information and generates content insights and growth recommendations.
+
+**Problem Solved:**
+
+Manually reviewing Instagram profiles, understanding content performance, and developing improvement strategies can be time-consuming. The application automates profile analysis and recommendation generation.
+
+**Technology Stack:**
 
 - Python
 - Streamlit
 - Apify API
-- Apify Instagram Scraper
-- Apify Instagram Profile Scraper
-- RAG-based workflow
+- Instagram Scraper
+- Instagram Profile Scraper
 - Groq API
-- Google Gemini API as a fallback
+- Google Gemini API
+- RAG workflow
 
-#### Verified workflow
+**Architecture and Workflow:**
 
-1. The user provides an Instagram profile URL.
-2. The application uses Apify's Instagram Scraper and Instagram Profile
-    Scraper to access Instagram profile data.
-3. The application processes the collected information through its
-    RAG-based workflow.
-4. The LLM-powered application generates account analysis and growth
-    suggestions.
-5. Groq API is integrated, with Gemini used as a fallback.
+1. User submits an Instagram profile URL.
+2. Apify Instagram Scraper and Instagram Profile Scraper collect publicly available profile and post information.
+3. Extracted information is processed to create useful context.
+4. The RAG workflow uses profile and content information to ground the analysis.
+5. The LLM generates profile insights and content recommendations.
+6. Streamlit displays the analysis and recommendations.
 
-#### Important implementation facts
+**Engineering Decisions:**
 
-- The project uses Apify scrapers; do not describe it as using the
-    official Instagram Graph API.
-- The application uses a RAG-based workflow.
-- The exact retrieval implementation details (for example, whether it
-    uses FAISS, BM25, a vector database, or a particular embedding
-    model) have not been verified in this knowledge base. Do not assume
-    it uses the same Hybrid RAG architecture as the separate document
-    assistant.
-- Groq integration and Gemini fallback are confirmed for this project.
-- The project is deployed on Streamlit Community Cloud.
+- Apify is used for public Instagram data extraction instead of implementing Instagram Graph API OAuth integration.
+- RAG helps ground recommendations in the collected profile and post information.
+- Groq is used as the primary LLM provider.
+- Google Gemini is integrated as a fallback provider.
 
-#### Example visitor explanation
+**Important:** The application analyzes publicly available profile information. It does not claim access to private Instagram account data.
 
-"The Social Media Agent takes an Instagram profile URL, uses Apify's
-Instagram Scraper and Instagram Profile Scraper to collect profile
-information, and processes that information through a RAG-based
-workflow. It then uses an LLM to provide account analysis and growth
-suggestions. The application integrates Groq and uses Gemini as a
-fallback. It is deployed on Streamlit Community Cloud."
+---
 
-------------------------------------------------------------------------
+### Project 3: Deepak Portfolio AI Assistant
+
+**Project Name:** Deepak Portfolio AI Assistant
+
+**Project Type:** Personal Portfolio Question-Answering Assistant.
+
+**Project Description:**
+
+An AI-powered assistant integrated into Deepak's personal portfolio website. It answers questions about Deepak's education, skills, projects, training, and career profile using information from a portfolio knowledge base.
+
+**Technology Stack:**
+
+- Python
+- FastAPI
+- RAG
+- FastEmbed
+- BAAI/bge-small-en-v1.5
+- FAISS
+- BM25
+- Reciprocal Rank Fusion (RRF)
+- Groq API
+- Google Gemini API
+- HTML
+- CSS
+- JavaScript
+
+**Architecture:**
+
+1. Portfolio information is maintained in a structured Markdown knowledge base.
+2. The ingestion pipeline processes and chunks the knowledge base.
+3. FastEmbed generates embeddings using BAAI/bge-small-en-v1.5.
+4. FAISS and BM25 support hybrid retrieval.
+5. RRF combines the retrieval rankings.
+6. The retrieved context and user question are passed to the LLM.
+7. FastAPI exposes the question-answering endpoint.
+8. JavaScript connects the website chatbot to the FastAPI backend.
+
+**LLM Reliability Improvements:**
+
+Groq is currently integrated and working. A multi-model Gemini-first fallback chain with Groq as the final fallback is being implemented and must not be described as completed until tested successfully.
+
+---
+
+## 3. Technical Skills
+
+### A. Skills Implemented in Projects
+
+These technologies have been used in practical project development:
+
+- Python
+- Generative AI application development
+- Large Language Model (LLM) API integration
+- Retrieval-Augmented Generation (RAG)
+- Hybrid Retrieval
+- FAISS vector search
+- BM25 keyword retrieval
+- Reciprocal Rank Fusion (RRF)
+- Text embeddings
+- FastEmbed
+- BAAI/bge-small-en-v1.5
+- LangChain
+- Streamlit
+- FastAPI
+- Groq API
+- Google Gemini API
+- Apify API
+- PyMuPDF
+- Git and GitHub
+- HTML, CSS, JavaScript fundamentals
+
+### B. Practised Skills and Foundational Knowledge
+
+- Python functions
+- Python Object-Oriented Programming fundamentals
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-learn fundamentals
+- Basic FastAPI endpoint creation
+- Prompt Engineering
+- Hugging Face
+- Machine Learning fundamentals
+
+### C. Studied and Conceptual Knowledge
+
+- Generative AI fundamentals
+- Large Language Model concepts
+- LLM application architecture
+- Agentic AI fundamentals
+- AI agents
+- Tool Calling
+- Embeddings and semantic search
+- RAG architecture
+- Dense and sparse retrieval
+- Hybrid search
+- Model API integration
+
+### D. Not Yet Studied or Not Yet Practised
+
+- LangGraph
+- Advanced SQL
+- Power BI
+- Advanced production database administration
+
+Do not claim professional-level expertise in technologies that have only been studied or practised at a foundational level.
+
+---
 
 ## 4. Education
 
 ### Bachelor of Computer Applications (BCA)
 
-- **Institution:** CGC University, Jhanjeri, Punjab
-- **Duration:** 2023--2026
-- **CGPA:** 7.49 / 10
-- **Status:** Coursework and examinations completed. Degree
-    certificate has not yet been issued and is pending.
+**University:** CGC University, Jhanjeri, Punjab
 
-Do not say that the degree certificate has been issued. Do not convert
-the CGPA into a percentage.
+**Duration:** 2023–2026
+
+**CGPA:** 7.49 / 10
+
+**Status:** Coursework and examinations completed. Degree certificate pending issuance.
 
 ### Class XII
 
-- **Board:** Punjab School Education Board (PSEB)
-- **School:** Robin Model Senior Secondary School, Dhuri
-- **Academic year:** 2022--2023
-- **Result:** 83%
+**School:** Robin Model Senior Secondary School, Dhuri
+
+**Board:** PSEB
+
+**Academic Year:** 2022–2023
+
+**Percentage:** 83%
 
 ### Class X
 
-- **Board:** Punjab School Education Board (PSEB)
-- **School:** Robin Model Senior Secondary School, Dhuri
-- **Academic year:** 2021--2022
-- **Result:** 89%
+**School:** Robin Model Senior Secondary School, Dhuri
 
-------------------------------------------------------------------------
+**Board:** PSEB
 
-## 5. Training and Learning
+**Academic Year:** 2021–2022
 
-### 5.1 NetSquare Softwares, Mohali
+**Percentage:** 89%
 
-- **Program:** Generative AI training
-- **Duration:** Six months, July--December 2026
-- **Status:** Ongoing as of December 10, 2026.
-- **Topics studied:** Python and libraries, OOP fundamentals, Machine
-    Learning concepts and model training, Generative AI, LLMs, API
-    integration, Hugging Face, RAG, Agentic AI fundamentals, and Tool
-    Calling.
+---
 
-Do not describe this training as completed or claim that a completion
-certificate has been issued. LangGraph has not yet been studied.
+## 5. Professional Training
 
-### 5.2 ThinkNEXT Technologies, Mohali
+### Generative AI Training
 
-- **Program:** Python and AI/ML training
-- **Duration:** 45 days, June--July 2025
-- **Status:** Completed.
-- **Topics covered:** Python fundamentals, NumPy, Pandas, Matplotlib,
-    Machine Learning fundamentals, and basic data handling and analysis.
+**Institute:** NetSquare Softwares, Mohali
 
-------------------------------------------------------------------------
+**Duration:** Six months, July–December 2026
 
-## 6. Tools and Technologies
+**Training Areas:**
 
-### Practical project use
+- Python programming
+- Python libraries
+- Object-Oriented Programming
+- Machine Learning fundamentals
+- Generative AI
+- Large Language Models
+- Hugging Face
+- LLM API integration
+- Retrieval-Augmented Generation
+- AI Agents
+- Agentic AI
+- Tool Calling
 
-- **Python:** Main programming language used in the projects.
-- **Streamlit:** Used to build the user interfaces for both AI
-    applications.
-- **LangChain:** Used in the RAG application workflow.
-- **FAISS:** Semantic vector retrieval in the Hybrid RAG Document
-    Assistant.
-- **BM25:** Keyword retrieval in the Hybrid RAG Document Assistant.
-- **RRF:** Combines semantic and keyword retrieval rankings in the
-    Hybrid RAG Document Assistant.
-- **Hugging Face:** Used with the `all-MiniLM-L6-v2` embedding model.
-- **Google Gemini API:** Integrated in the projects; fallback is
-    verified for the Social Media Agent but not for the Hybrid RAG
-    Document Assistant.
-- **Groq API:** Integrated in both projects.
-- **Apify API:** Used by the Social Media Agent through Instagram
-    Scraper and Instagram Profile Scraper.
-- **PyMuPDF:** Used for PDF text extraction.
-- **Ollama:** Used to run local LLMs, including Llama 3.2, on Deepak's
-    computer.
-- **Git and GitHub:** Used for version control and hosting project
-    source code.
-- **Visual Studio Code:** Development environment.
+### Python and AI/ML Training
 
-### Deployment status
+**Institute:** ThinkNEXT Technologies, Mohali
 
-| Project | Deployment status |
-|---|---|
-| Social Media Agent | Deployed on Streamlit Community Cloud. |
-| Hybrid RAG Document Assistant | Runs locally; not publicly deployed. |
+**Duration:** 45 days, June–July 2025
 
-Do not imply that every tool listed is used in every project.
+**Training Areas:**
 
-------------------------------------------------------------------------
+- Python programming
+- NumPy
+- Pandas
+- Matplotlib
+- Machine Learning fundamentals
 
-## 7. Career Interests
+---
 
-### Target roles
+## 6. Career Preferences
 
-Deepak is interested in entry-level / fresher opportunities focused on
-Generative AI, including:
+Deepak is looking for fresher and entry-level opportunities focused on Generative AI application development.
+
+**Preferred Positions:**
 
 - Generative AI Developer
 - Junior Generative AI Engineer
 - LLM Application Developer
 - Junior LLM Engineer
-- AI Agent Developer
 - RAG Application Developer
+- AI Agent Developer
 
-These are target roles, not previous job titles.
+**Work Arrangement:** Onsite preferred; hybrid and remote opportunities are also acceptable.
 
-### Work preferences
+**Experience Level:** Fresher / Entry-level.
 
-- **First preference:** Onsite roles.
-- **Also open to:** Hybrid and remote roles.
-- **Experience level:** Fresher / entry-level.
-- **Career focus:** Generative AI roles only.
+**Career Focus:** Generative AI, LLM-powered applications, RAG systems, and AI agents.
 
-### Suggested response to a recruiter
+---
 
-"Deepak is an entry-level candidate focused on Generative AI
-development. He is interested in roles involving LLM applications, RAG
-systems, and AI agents. He prefers onsite opportunities and is also open
-to hybrid and remote positions."
+## 7. Contact Information
 
-------------------------------------------------------------------------
+**Email:** [dgarg5080@gmail.com](mailto\:dgarg5080@gmail.com)
 
-## 8. Contact and Professional Links
+**Phone:** +91-8264271283
 
-Deepak has explicitly approved sharing these details with recruiters and
-portfolio visitors when they ask how to contact him.
+**LinkedIn:** [https://linkedin.com/in/deepak45ab](https://linkedin.com/in/deepak45ab)
 
-- **Email:** dgarg5080@gmail.com
-- **Phone:** +91-8264271283
-- **Location:** Dhuri, Punjab, India
-- **LinkedIn:** https://linkedin.com/in/deepak45ab
-- **GitHub:** https://github.com/DeepakGarg123
+**GitHub:** [https://github.com/DeepakGarg123](https://github.com/DeepakGarg123)
 
-### Example contact response
+**Medium:** [https://medium.com/@deepaknetsquare](https://medium.com/@deepaknetsquare)
 
-"You can contact Deepak at **dgarg5080@gmail.com** or
-**+91-8264271283**. You can also connect with him on
-[LinkedIn](https://linkedin.com/in/deepak45ab) or explore his projects
-on [GitHub](https://github.com/DeepakGarg123)."
+**Portfolio:** Deepak's personal portfolio website.
 
-------------------------------------------------------------------------
+---
 
-## Suggested visitor questions
+## 8. Instructions for the Portfolio AI Assistant
 
-The portfolio assistant can use these as suggested prompts:
+When answering questions about Deepak:
 
-- Tell me about Deepak.
-- What Generative AI skills does he have?
-- Explain the Hybrid RAG Document Assistant.
-- How does the Social Media Agent work?
-- Which projects are deployed?
-- What technologies has he used in his projects?
-- What is his educational background?
-- Is he available for entry-level Generative AI opportunities?
-- What kind of roles is he looking for?
-- How can I contact him?
-
-## Response examples
-
-### Visitor: "Tell me about yourself."
-
-"Deepak Garg is an aspiring Generative AI Developer from Dhuri, Punjab.
-He has completed his BCA coursework and examinations, and is currently
-pursuing Generative AI training at NetSquare Softwares, Mohali. He has
-built a Hybrid RAG Document Assistant and a Social Media Agent, gaining
-practical experience with LLM APIs, LangChain, retrieval systems, and
-Streamlit."
-
-### Visitor: "Which project is deployed?"
-
-"Deepak's Social Media Agent is deployed on Streamlit Community Cloud.
-His Hybrid RAG Document Assistant has been run locally on his computer
-and is not publicly deployed."
-
-### Visitor: "Does he have professional experience?"
-
-"Deepak is currently positioning himself for fresher and entry-level
-Generative AI roles. This portfolio knowledge base does not claim any
-professional employment experience."
-
-### Visitor: "Does he know LangGraph?"
-
-"LangGraph is not listed as a studied or practised technology in
-Deepak's current verified profile."
-
-------------------------------------------------------------------------
-
-*Last reviewed: December 10, 2026. Update this file whenever Deepak
-verifies a new skill, project implementation, deployment, education
-status, or career preference. Keep all claims evidence-based.*
+1. Use only facts present in the retrieved knowledge base.
+2. Do not invent employment history, qualifications, project features, or technical skills.
+3. Clearly distinguish implemented skills from foundational and conceptual knowledge.
+4. Describe Deepak as a fresher / entry-level Generative AI Developer.
+5. Do not claim that the BCA degree certificate has been issued.
+6. Use the CGPA exactly as 7.49 / 10.
+7. Distinguish the three projects and their individual architectures.
+8. State that Hybrid RAG Document Assistant is deployed on Streamlit Community Cloud.
+9. Use the correct current embedding model: BAAI/bge-small-en-v1.5 through FastEmbed.
+10. Do not claim that the Portfolio AI Assistant's Gemini multi-model fallback is operational until it has been successfully tested.
+11. Keep answers clear, professional, concise, and easy for recruiters to understand.
+12. If information is missing, clearly state that the information is not available in the knowledge base.
