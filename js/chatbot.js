@@ -1,5 +1,5 @@
 
-const API_URL = "http://127.0.0.1:8000/chat";
+const API_URL = "https://deepak-portfolio-api-m9yh.onrender.com/chat";
 
 const toggleButton = document.getElementById("chatbot-toggle");
 const closeButton = document.getElementById("chatbot-close");

@@ -27,11 +27,16 @@ app = FastAPI(
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],  # Restrict to portfolio domain before production
+    allow_origins=[
+        "https://deepak-portfolio-blue-eight.vercel.app",
+        "http://127.0.0.1:5500",
+        "http://localhost:5500",
+    ],
     allow_credentials=False,
     allow_methods=["GET", "POST"],
     allow_headers=["Content-Type"],
 )
+
 
 # ---------------------------------
 # 3. Request Model
