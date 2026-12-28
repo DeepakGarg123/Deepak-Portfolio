@@ -2,7 +2,9 @@ from collections import Counter
 import re
 from pathlib import Path
 
-from langchain_community.embeddings.fastembed import FastEmbedEmbeddings
+import fastembed
+from langchain_community.embeddings import FastEmbedEmbeddings
+
 from langchain_community.vectorstores import FAISS
 from rank_bm25 import BM25Okapi
 
